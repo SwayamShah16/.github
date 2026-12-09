@@ -138,6 +138,7 @@ I craft scalable, robust, and user-focused software solutions. My journey spans 
 
 ## 🏆 Achievements & Recognition
 
+
 <table>
 <tr>
 <td align="center" width="50%">
@@ -174,6 +175,7 @@ I craft scalable, robust, and user-focused software solutions. My journey spans 
 </td>
 </tr>
 </table>
+
 
 
 ## 📊 GitHub Analytics
