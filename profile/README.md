@@ -7,7 +7,6 @@
 <div align="center">
 
 # Swayam Shah
-
 <p>
   <a href="https://swayam-shah16.vercel.app/" target="_blank"><img alt="Portfolio" src="https://img.shields.io/badge/-Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"></a>&nbsp;
   <a href="https://www.linkedin.com/in/swayam-shah-ss160905/" target="_blank"><img alt="LinkedIn" src="https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>&nbsp;
@@ -120,14 +119,21 @@ I craft scalable, robust, and user-focused software solutions. My journey spans 
 ## 🚀 Projects
 
 - **[SAViR — AI-Powered Developer Skill Assessment](https://github.com/SwayamShah16/SAViR-An-AI-Powered-Developer-Skill-Assessment-Verification-and-Software-Engineering-Readiness)** — Assesses developer skills and engineering readiness with AI code review, GitHub analysis, skill-gap insights, and a RAG-based mentor.
+  
 - **[Symptoms-to-Report](https://github.com/SwayamShah16/Symptoms-to-Report)** — Helps people organize symptoms into a clear report for healthcare professionals and offers general guidance on how soon to seek care.
+  
 - **[Hospital Reception Management System](https://github.com/SwayamShah16/Hospital-Reception-Management-System)** — A JSP, Servlets, JDBC, and MySQL hospital ERP for managing patients, appointments, staff, rooms, payments, inventory, and more.
+  
 - **[University Management System](https://github.com/SwayamShah16/University-Management-System)** — A Java Swing and MySQL application for managing university students, teachers, departments, marks, and leave records.
+  
 - **[Decentralized Chat Application](https://github.com/SwayamShah16/Decentralized-Chat-Application)** — A distributed chat application built with Solidity, MetaMask, Hardhat, React, and ethers.js.
+  
 - **[Portfolio Website](https://github.com/SwayamShah16/SwayamShah16.github.io)** — My personal portfolio website showcasing my work and experience. [Live portfolio](https://swayam-shah16.vercel.app/).
-- **[BookWise — Book Recommendation](https://github.com/SwayamShah16/Book-Recommendation-for-NLP)** — A Python and Streamlit app for book discovery, content-based recommendations, reading progress, and catalogue insights.
+  
 - **[Fake Social Media Account Detection](https://github.com/SwayamShah16/Fake-Social-Media-Account-Detection)** — A machine-learning project that analyzes Instagram profile data to identify potentially fake accounts.
+  
 - **[Import-Export ERP System](https://github.com/SwayamShah16/Import-Export-ERP-System)** — A JSP, Servlets, JDBC, and MySQL seller ERP for managing products, contacts, profiles, and reports.
+  
 - **[Power BI Dashboards](https://github.com/SwayamShah16/Power-BI-Dashboards-)** — A collection of dashboards and data visualization work using Power BI.
 
 ## 🏆 Achievements & Recognition
