@@ -199,10 +199,8 @@ I craft scalable, robust, and user-focused software solutions. My journey spans 
 <img src="https://img.shields.io/badge/-Enterprise%20Systems-4C72B0?style=for-the-badge&logo=database&logoColor=white" alt="Enterprise Systems" />
 <img src="https://img.shields.io/badge/-Backend%20APIs-2E7D32?style=for-the-badge&logo=fastapi&logoColor=white" alt="Backend APIs" />
 <img src="https://img.shields.io/badge/-Database%20Design-0066CC?style=for-the-badge&logo=postgresql&logoColor=white" alt="Database Design" />
-
 <img src="https://img.shields.io/badge/-Data%20Analytics-FFB300?style=for-the-badge&logo=powerbi&logoColor=white" alt="Data Analytics" />
 <img src="https://img.shields.io/badge/-ML%20%26%20AI-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="Machine Learning" />
-<img src="https://img.shields.io/badge/-Cloud%20Architecture-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" alt="Cloud Architecture" />
 <img src="https://img.shields.io/badge/-AI--Powered%20Tools-412991?style=for-the-badge&logo=openai&logoColor=white" alt="AI Tools" />
 
 </div>
